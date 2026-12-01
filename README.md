@@ -14,7 +14,7 @@ A checkers engine in one small file of Python (3.13, standard library only, noth
 python3.13 main.py
 ```
 
-It reads the trial brief from `MAKEFUN_PROMPT_FILE` and plays its games through the env at `MAKEFUN_ENV_URL`.
+It plays its games through the env at `MAKEFUN_ENV_URL`.
 
 ---
 
